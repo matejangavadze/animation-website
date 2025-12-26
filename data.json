@@ -1,0 +1,44 @@
+{
+  "beverages": [
+    {
+      "id": 1,
+      "name": "Cranberry Apple Raspberry",
+      "description": "Experience the perfect blend of tart cranberries, crisp apples, and sweet raspberries. Made with 100% natural flavors and packed with Vitamin C to keep you refreshed all day long.",
+      "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&h=600&fit=crop",
+      "bgPrimary": "#c026d3",
+      "bgSecondary": "#7c3aed"
+    },
+    {
+      "id": 2,
+      "name": "Tropical Mango Passion",
+      "description": "Escape to paradise with our exotic blend of ripe mangoes and passion fruit. A tropical sensation that brings sunshine to every sip, loaded with natural vitamins.",
+      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?w=400&h=600&fit=crop",
+      "bgPrimary": "#f59e0b",
+      "bgSecondary": "#ea580c"
+    },
+    {
+      "id": 3,
+      "name": "Berry Blast Fusion",
+      "description": "An explosion of mixed berries in every bottle. Blueberries, strawberries, and blackberries come together for the ultimate antioxidant-rich refreshment.",
+      "image": "https://images.unsplash.com/photo-1595981267035-7b04ca84a82d?w=400&h=600&fit=crop",
+      "bgPrimary": "#4f46e5",
+      "bgSecondary": "#7c3aed"
+    },
+    {
+      "id": 4,
+      "name": "Citrus Sunrise Blend",
+      "description": "Wake up to the bright, zesty combination of oranges, grapefruits, and a hint of lemon. Pure citrus energy to jumpstart your morning routine.",
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=600&fit=crop",
+      "bgPrimary": "#dc2626",
+      "bgSecondary": "#f59e0b"
+    },
+    {
+      "id": 5,
+      "name": "Green Garden Refresh",
+      "description": "A revitalizing mix of cucumber, mint, and green apple. Clean, crisp, and incredibly refreshing—nature's perfect hydration solution.",
+      "image": "https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=400&h=600&fit=crop",
+      "bgPrimary": "#16a34a",
+      "bgSecondary": "#0d9488"
+    }
+  ]
+}

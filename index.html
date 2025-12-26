@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Beverages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background layers for smooth transition -->
+    <div class="bg-layer bg-layer-1" id="bgLayer1"></div>
+    <div class="bg-layer bg-layer-2" id="bgLayer2"></div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+        <div class="showcase">
+            <div class="content">
+                <h1 class="title" id="title">Cranberry Apple Raspberry</h1>
+                <p class="description" id="description">
+                    Experience the perfect blend of tart cranberries, crisp apples, and sweet raspberries. 
+                    Made with 100% natural flavors and packed with Vitamin C to keep you refreshed all day long.
+                </p>
+                <button class="btn" id="btn">Buy Now</button>
+            </div>
+
+            <div class="product-wrapper">
+                <div class="divider"></div>
+                <div class="bottle-glow"></div>
+                <div class="bottle-container">
+                    <img src="" alt="Beverage bottle" class="bottle" id="bottle">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-arrows">
+        <button class="nav-btn prev" id="prevBtn" aria-label="Previous">
+            <svg viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+        <button class="nav-btn next" id="nextBtn" aria-label="Next">
+            <svg viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination" id="pagination"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
